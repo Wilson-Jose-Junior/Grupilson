@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Viagem ao Japão</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#f5f5f5;
+      color:#333;
+    }
+
+    header{
+      height:100vh;
+      background:url('https://images.unsplash.com/photo-1549692520-acc6669e2f0c?q=80&w=1400&auto=format&fit=crop') center/cover;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:white;
+    }
+
+    header .overlay{
+      background:rgba(0,0,0,0.6);
+      padding:40px;
+      border-radius:15px;
+    }
+
+    header h1{
+      font-size:60px;
+      margin-bottom:15px;
+    }
+
+    header p{
+      font-size:22px;
+    }
+
+    nav{
+      background:#d60000;
+      padding:15px;
+      text-align:center;
+      position:sticky;
+      top:0;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+    }
+
+    section{
+      padding:60px 10%;
+    }
+
+    h2{
+      color:#d60000;
+      margin-bottom:20px;
+      font-size:35px;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+      gap:25px;
+      margin-top:30px;
+    }
+
+    .card{
+      background:white;
+      border-radius:12px;
+      overflow:hidden;
+      box-shadow:0 4px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    .card img{
+      width:100%;
+      height:200px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+    }
+
+    .card h3{
+      margin-bottom:10px;
+    }
+
+    footer{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:25px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      padding:12px 25px;
+      background:#d60000;
+      color:white;
+      text-decoration:none;
+      border-radius:8px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#a00000;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="overlay">
+      <h1>✈️ Viagem ao Japão</h1>
+      <p>Descubra a cultura, tecnologia e beleza do país do sol nascente.</p>
+      <a href="#destinos" class="btn">Explorar</a>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#destinos">Destinos</a>
+    <a href="#culinaria">Culinária</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <section id="sobre">
+    <h2>Sobre o Japão</h2>
+    <p>
+      O Japão é um país incrível que mistura tradição e modernidade.
+      Você pode visitar templos antigos, cidades futuristas, montanhas,
+      praias e experimentar uma culinária única.
+    </p>
+  </section>
+
+  <section id="destinos">
+    <h2>Destinos Populares</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1536098561742-ca998e48cbcc?q=80&w=1200&auto=format&fit=crop" alt="Tóquio">
+        <div class="card-content">
+          <h3>Tóquio</h3>
+          <p>
+            A capital japonesa cheia de tecnologia, anime, luzes e cultura pop.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=1200&auto=format&fit=crop" alt="Kyoto">
+        <div class="card-content">
+          <h3>Kyoto</h3>
+          <p>
+            Conhecida pelos templos tradicionais, jardins e cultura histórica.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?q=80&w=1200&auto=format&fit=crop" alt="Monte Fuji">
+        <div class="card-content">
+          <h3>Monte Fuji</h3>
+          <p>
+            Um dos cartões-postais mais famosos do Japão.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="culinaria">
+    <h2>Culinária Japonesa</h2>
+    <p>
+      Experimente sushi, ramen, yakisoba, tempurá e muitos outros pratos típicos.
+      A gastronomia japonesa é famosa no mundo inteiro.
+    </p>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+
+    <form>
+      <input type="text" placeholder="Seu nome" required
+      style="width:100%; padding:12px; margin:10px 0;">
+
+      <input type="email" placeholder="Seu e-mail" required
+      style="width:100%; padding:12px; margin:10px 0;">
+
+      <textarea placeholder="Sua mensagem"
+      style="width:100%; padding:12px; height:120px; margin:10px 0;"></textarea>
+
+      <button class="btn">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>🌸 Site sobre Viagem ao Japão | Desenvolvido em HTML & CSS</p>
+  </footer>
+
+</body>
+</html>
